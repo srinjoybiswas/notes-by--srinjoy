@@ -55,11 +55,11 @@
                 rating:9.0, 
                 pdfLink:"assets/pdfs/Marketing_Principles.pdf", // Changed to a unique placeholder link
                 modules: [
-                    { title: "Module 1", pdfLink: "assets/pdfs/3RD-SEM/PRINCIPAL OF MARKETING/M1.pdf" },
-                    { title: "Module 2", pdfLink: "assets/pdfs/3RD-SEM/PRINCIPAL OF MARKETING/M2.pdf" },
-                    { title: "Module 3", pdfLink: "assets/pdfs/3RD-SEM/PRINCIPAL OF MARKETING/M3.pdf"},
-                    { title: "Module 4", pdfLink: "assets/pdfs/3RD-SEM/PRINCIPAL OF MARKETING/M4.pdf"},
-                    { title: "Module 5", pdfLink: "assets/pdfs/3RD-SEM/PRINCIPAL OF MARKETING/M5.pdf"},
+                    { title: "Module 1", pdfLink: "assets/pdfs/3RD-SEM/PRINCIPAL OF MAKETING/M1.pdf" },
+                    { title: "Module 2", pdfLink: "assets/pdfs/3RD-SEM/PRINCIPAL OF MAKETING/M2.pdf" },
+                    { title: "Module 3", pdfLink: "assets/pdfs/3RD-SEM/PRINCIPAL OF MAKETING/M3.pdf"},
+                    { title: "Module 4", pdfLink: "assets/pdfs/3RD-SEM/PRINCIPAL OF MAKETING/M4.pdf"},
+                    { title: "Module 5", pdfLink: "assets/pdfs/3RD-SEM/PRINCIPAL OF MAKETING/M5.pdf"},
                 ]
             },
             
@@ -284,4 +284,5 @@
                     }
                 });
             }
+
         });
